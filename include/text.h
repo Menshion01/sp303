@@ -1,7 +1,7 @@
 #ifndef TEXT_H
 #define TEXT_H
 
-#include <citro2D.h>
+#include <citro2d.h>
 #include <stdarg.h>
 
 // extern float size;

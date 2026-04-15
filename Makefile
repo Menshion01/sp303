@@ -29,8 +29,7 @@ CFLAGS := -Wall -Wextra -D__3DS__ -O3 -g3 \
     $(foreach d,$(INCLUDES),-I$(TOPDIR)/$(d)) \
     -I$(DEVKITPRO)/libctru/include \
     -I$(DEVKITPRO)/portlibs/3ds/include \
-    -I$(DEVKITPRO)/portlibs/3ds/include/sidplay \
-    -I$(DEVKITPRO)/portlibs/3ds/include/opus
+    -I$(DEVKITPRO)/libctru/include/c2d
 
 CXXFLAGS := $(CFLAGS) -fno-rtti -fno-exceptions -std=gnu++11
 
@@ -39,7 +38,7 @@ ASFLAGS := $(ARCH) -g
 LDFLAGS := -specs=3dsx.specs $(ARCH) -Wl,-Map,$(notdir $*.map)
 
 # Add libraries
-LIBS := -lsidplay -lctru -lm -lmpg123 -lcitro2d -lcitro3d -lctru -lm
+LIBS := -lctru -lm -lmpg123 -lcitro2d -lcitro3d -lctru -lm
 
 #---------------------------------------------------------------------------------
 # list of directories containing libraries, this must be the top level containing

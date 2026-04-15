@@ -49,7 +49,7 @@ int padPress(int i, int j) {
   float pitchScale = 1;
 
   // [DEBUG] set first buffer to a sound
-  soundBuffers[0] = "sdmc:/3ds/3DSoundboard/radio.mp3";
+  //soundBuffers[0] = "sdmc:/3ds/3DSoundboard/radio.mp3";
 
   // [DEBUG] Force pitch adjustment very interesting indeed
   //channelPitch[index - currentBank * 8] = powf(2.0f, pitchScale / 12.0f);
